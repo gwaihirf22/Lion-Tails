@@ -16,6 +16,8 @@ Stories are generated with an OpenAI or self-hosted model depending on the
 user's tier (see [Model tiers](#model-tiers)); pictures with the `gpt-image-2.5`
 models (`gpt-image-2` is kept as a legacy choice).
 
+**Live:** <https://liontails.paul-blake.com>
+
 ## Stack
 
 | | |
@@ -588,7 +590,7 @@ defines* — rather than a number that has to be maintained in two places.
 
 ### Server setup
 
-Most of this is already done on PaulServer:
+Setup is complete and the site is live. To rebuild the server from scratch:
 
 - `/mnt/user/appdata/lion-tails/docker-compose.yml` is in place (host port
   **3003** — 3002 was already taken by `libation-gui`).
@@ -603,7 +605,7 @@ Most of this is already done on PaulServer:
   Cloudflare DNS plugin, and `liontails.paul-blake.com` already resolves — so
   no certificate or DNS work is needed.
 
-Remaining:
+Then:
 
 1. Set the GitHub secrets listed above. `POSTGRES_PASSWORD` must be set before
    the first deploy or `postgres:15` refuses to initialize.
